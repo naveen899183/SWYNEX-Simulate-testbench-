@@ -1,0 +1,4 @@
+Design pane: paste rtl/digital_controller.sv
+Testbench pane: paste testbench/tb_digital_controller.sv
+Settings: SystemVerilog; Icarus Verilog; enable Open EPWave after run.
+Waveform dump commands are included in the testbench.
